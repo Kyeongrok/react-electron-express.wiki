@@ -1,3 +1,4 @@
+1. 
 1.gmail 가입
 2.github 가입
 3.skype 설치
